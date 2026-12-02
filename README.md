@@ -11,7 +11,7 @@ It may be very very poorly written but it works like a charm. It was the first t
 
 ## Installation
 ```bash
-git clone [https://github.com/RanDough/Normal-Distribution-Calculator.git](https://github.com/RanDough/Normal-Distribution-Calculator.git)
+git clone https://github.com/RanDough/Normal-Distribution-Calculator.git
 cd Normal-Distribution-Calculator
 pip install -r requirements.txt
 ```
